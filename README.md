@@ -43,7 +43,7 @@ I'm a Technical Architect with **15+ years** of experience in the **.NET** ecosy
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Architecture
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000000?style=for-the-badge&logo=architecture&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-111827?style=for-the-badge)
 ![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Event Driven](https://img.shields.io/badge/Event--Driven-FF6F00?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![DDD](https://img.shields.io/badge/Domain--Driven_Design-0D9488?style=for-the-badge&logo=hive&logoColor=white)
