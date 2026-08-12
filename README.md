@@ -1,81 +1,48 @@
 # Hi, I'm Alka Shivane 👋
 
-**Associate Technical Architect** · .NET & Azure  
-📍 Mumbai · 🏢 [Lionbridge Technologies](https://www.lionbridge.com)
-
-Seasoned Technical Architect with **15+ years** of experience specializing in the .NET ecosystem and Azure cloud solutions. Proven track record designing and implementing enterprise-scale applications, leading technical teams, and driving digital transformation—with expertise in cloud architecture, microservices, and modern development practices.
+**Associate Technical Architect** at Lionbridge · Mumbai
 
 ---
 
-## Work experience
+## 👩‍💻 About Me
 
-### Associate Technical Architect — Lionbridge Technologies  
-**June 2017 – Present**
+I'm a Technical Architect with **15+ years** of experience in the **.NET** ecosystem and **Azure** cloud solutions. I design and deliver enterprise-scale applications, lead technical teams, and drive digital transformation with a focus on cloud architecture, microservices, and modern development practices.
 
-- Orchestrated migration of legacy systems to Azure cloud
-- Designed microservices architecture and contributed to redesigning applications from monolith to microservices
-- Mentored a team of 6 developers
-- Integrated multiple third-party APIs and services into existing applications
-- Developed and maintained large-scale .NET applications
-- Implemented secure authentication systems
-
-### Senior Developer — Capgemini  
-**January 2014 – June 2017**
-
-- Developed and supported MVC applications with enhanced functionality
-- Maintained and enhanced WCF services and Web APIs for seamless integrations
-- Conducted requirement analysis, proposed solutions, and implemented enhancements for web applications
-- Optimized database performance with SQL Server, including stored procedures and complex queries
-- Created and executed unit and integration test cases to ensure application reliability
-
-### Developer — Capgemini  
-**January 2012 – December 2013**
-
-- Developed and maintained 3-tier applications, Windows Services, and Web Services for enterprise systems
-- Automated workflows with SSIS packages and scripted Adobe LiveCycle documents with QA oversight
-- Optimized database performance using SQL Server, AS400 queries, and complex stored procedures
-- Conducted requirement analysis, implemented enhancements, and created unit/integration test cases
-
-### Production Support Engineer — Capgemini  
-**March 2010 – September 2011**
-
-- Monitored application logs and analyzed code to identify and resolve production bugs
-- Applied security patches on production servers and performed post-upgrade integrity testing
-- Handled IIS upgrades on production servers
-- Followed best practices for client communication and production support
+- 🔭 Currently working as **Associate Technical Architect** at **Lionbridge Technologies**
+- ☁️ Passionate about **Azure**, **.NET**, and building scalable cloud-native solutions
+- 🏆 Recognized as **Star Performer** and **Solution Wizard** for cloud migration and modernization work
+- 📫 Reach me at [Alka.shivane@outlook.com](mailto:Alka.shivane@outlook.com)
 
 ---
 
-## Key achievements
+## 💻 Tech Stack
 
-- **Star Performer (2017)** — Successfully took over a project and implemented SignalR with Python integration
-- **Solution Wizard (2024)** — Recognized for a successful cloud migration project and contributing to redesigning an application from monolith to microservices
+### Cloud & DevOps
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Azure Pipelines](https://img.shields.io/badge/Azure_Pipelines-2560E0?style=for-the-badge&logo=azurepipelines&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![IaaS](https://img.shields.io/badge/IaaS-232F3E?style=for-the-badge&logo=amazonec2&logoColor=white)
+![PaaS](https://img.shields.io/badge/PaaS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
----
+### Programming & Frameworks
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![Web API](https://img.shields.io/badge/Web_API-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
-## Technical skills
+### Architecture
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Event Driven](https://img.shields.io/badge/Event--Driven-FF6F00?style=for-the-badge&logo=apachekafka&logoColor=white)
+![DDD](https://img.shields.io/badge/Domain--Driven_Design-0D9488?style=for-the-badge&logo=hive&logoColor=white)
 
-| Area | Technologies |
-|------|----------------|
-| **Cloud & infrastructure** | Azure Cloud Services, Azure DevOps, IaaS, PaaS, cloud architecture patterns |
-| **Programming** | C#, .NET Framework, .NET Core, ASP.NET MVC, Web API |
-| **Database** | SQL Server, Snowflake |
-| **Architecture** | Microservices, event-driven architecture, domain-driven design |
-| **DevOps** | CI/CD, Azure Pipelines |
-| **Tools** | Git, Visual Studio, Azure Monitor, Application Insights |
+### Databases
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
----
-
-## Education & certifications
-
-- **B.Sc. Computer Science** — R. Jhunjhunwala College, Mumbai University (2009)
-- **Microsoft Azure Fundamentals (AZ-900)**
-
----
-
-## Connect
-
-- 💼 GitHub: [github.com/alkashivane](https://github.com/alkashivane)
-- ✉️ Email: [Alka.shivane@outlook.com](mailto:Alka.shivane@outlook.com)
-
-Thanks for visiting — feel free to reach out to discuss .NET architecture, Azure, or solution design.
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Application Insights](https://img.shields.io/badge/Application_Insights-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
